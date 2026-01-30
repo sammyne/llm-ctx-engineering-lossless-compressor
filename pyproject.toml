@@ -1,0 +1,9 @@
+[project]
+name = "lossless-comtext-compressor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain~=1.0",
+]
